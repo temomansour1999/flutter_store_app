@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "699039130136",
+    "project_id": "tammmaproject",
+    "storage_bucket": "tammmaproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699039130136:android:23500c3f806253b0f0196d",
+        "android_client_info": {
+          "package_name": "com.yourdomain.store22"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "699039130136-uno9590qpbqoif2s9tbicrn4fovr1j1g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.yourdomain.store22",
+            "certificate_hash": "5391ed5b1022d2c70ac72ffa60ebe15bef42f079"
+          }
+        },
+        {
+          "client_id": "699039130136-ob8qvfl425vlqb3os4d2tdu98q1ilku1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJJidPSBsPiAiCsPOZgBDiPI5TV4Vn4xU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "699039130136-ob8qvfl425vlqb3os4d2tdu98q1ilku1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
